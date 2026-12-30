@@ -1,0 +1,14 @@
+# Build outputs
+build/
+*.o
+*.d
+*.out
+*.exe
+*.bin
+test_runner
+
+# Editor / OS clutter
+.vscode/
+*.swp
+.DS_Store
+Thumbs.db
